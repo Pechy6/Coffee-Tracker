@@ -1,0 +1,61 @@
+/CoffeeTracker.sln
+# Build results
+bin/
+obj/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Entity Framework
+*.dbmdl
+
+# Publish output
+publish/
+wwwroot/dist/
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Local configuration
+appsettings.Development.json
+
+# Rider cache
+.idea/
+*.DotSettings.user
+
+# Node modules (pokud používáš npm)
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+
+#Database
+*.db

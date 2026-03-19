@@ -1,0 +1,25 @@
+@model CoffeeViewModel
+
+<div class="container-md">
+
+    <h1 class="mb-3">Coffee list</h1>
+    <h3 class="mb-2">All coffees</h3>
+    @foreach (var coffee in Model.Coffees)
+    {
+        <p>@coffee.Name</p>
+    }
+    <div class="mt-5">
+        <h3 class="mb-2">Favorite Coffees</h3>
+        <ul class="list-group shadow-sm">
+            @foreach (var coffee in Model.FavoriteCoffees)
+            {
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    <b>Name:</b>@coffee.Name <b>Origin:</b>@coffee.Origin <b>Strength:</b>@coffee.Strenght</li>
+            }
+        </ul>
+    </div>
+    <h3 class="mt-2 mb-2">Total of Coffees</h3>
+    <p>@Model.TotalCount</p>
+    <h3 class="mb-2">Total of favorite Coffees</h3>
+    <p>@Model.FavoriteCount</p>
+</div>
